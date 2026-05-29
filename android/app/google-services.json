@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "172704847003",
+    "project_id": "ifaira-fashion",
+    "storage_bucket": "ifaira-fashion.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:172704847003:android:4536b86e061969a054e23e",
+        "android_client_info": {
+          "package_name": "com.example.flutter_ifaira_fashion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJMKZV5e7mpZACk5mPVDIcGIKY2mN6oaU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
